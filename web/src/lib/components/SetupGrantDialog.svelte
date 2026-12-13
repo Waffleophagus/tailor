@@ -59,8 +59,9 @@
 					aria-label="Close"
 					onclick={handleClose}
 					class="grid h-8 w-8 cursor-pointer place-items-center rounded-md border border-panel-border bg-panel-weak text-xl leading-none text-primary transition-[background-color,border-color] duration-[160ms] ease-out hover:border-teal hover:bg-hover"
-					>×</button
 				>
+					×
+				</button>
 			</div>
 			<div class="flex flex-col gap-[0.8rem] p-4">
 				{#if statusMessage}
@@ -88,16 +89,18 @@
 					</p>
 				{/if}
 				<div class="flex flex-wrap justify-end gap-2 pt-[0.2rem]">
-					<button class="btn-secondary" type="button" onclick={handleClose} disabled={busy}
-						>Not now</button
-					>
+					<button class="btn-secondary" type="button" onclick={handleClose} disabled={busy}>
+						Not now
+					</button>
 					{#if editing}
 						<button
 							class="btn-secondary"
 							type="button"
 							disabled={busy}
-							onclick={() => (editing = false)}>Back</button
+							onclick={() => (editing = false)}
 						>
+							Back
+						</button>
 						<button
 							class="btn-primary"
 							type="button"
@@ -111,8 +114,10 @@
 							class="btn-secondary"
 							type="button"
 							disabled={busy}
-							onclick={() => (editing = true)}>Edit grant</button
+							onclick={() => (editing = true)}
 						>
+							Edit grant
+						</button>
 						<button class="btn-primary" type="button" disabled={busy} onclick={onAccept}>
 							{busy ? 'Applying...' : 'Add recommended grant'}
 						</button>
