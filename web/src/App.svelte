@@ -462,9 +462,9 @@
 								Save validated policy
 							</button>
 						{/if}
-						<button class="btn-primary" type="button" onclick={session.openEditor}
-							>Edit policy</button
-						>
+						<button class="btn-primary" type="button" onclick={session.openEditor}>
+							Edit policy
+						</button>
 					{:else if cloudStatus.authenticated}
 						<span
 							class="view-only-pill"
@@ -544,12 +544,12 @@
 					{#if viewport.isMobile}
 						<div class="graph-hud graph-hud-mobile" aria-label="Graph summary">
 							<div class="hud-row">
-								<span class="hud-chip"
-									><strong class="hud-chip-strong">{graphOnlineCount}</strong> online</span
-								>
-								<span class="hud-chip"
-									><strong class="hud-chip-strong">{visibleEdges.length}</strong> links</span
-								>
+								<span class="hud-chip">
+									<strong class="hud-chip-strong">{graphOnlineCount}</strong> online
+								</span>
+								<span class="hud-chip">
+									<strong class="hud-chip-strong">{visibleEdges.length}</strong> links
+								</span>
 								{#if session.effectivePreviewEvaluation}
 									<span class="hud-chip hud-chip-warn">Preview</span>
 								{/if}
@@ -568,21 +568,21 @@
 						</div>
 					{:else}
 						<div class="graph-hud" aria-label="Graph summary">
-							<span class="hud-chip"
-								><strong class="hud-chip-strong">{graphOnlineCount}</strong> online</span
-							>
-							<span class="hud-chip"
-								><strong class="hud-chip-strong">{visibleEdges.length}</strong> links</span
-							>
+							<span class="hud-chip">
+								<strong class="hud-chip-strong">{graphOnlineCount}</strong> online
+							</span>
+							<span class="hud-chip">
+								<strong class="hud-chip-strong">{visibleEdges.length}</strong> links
+							</span>
 							{#if session.effectivePreviewEvaluation}
 								<span class="hud-chip hud-chip-warn">Preview</span>
 							{/if}
 							{#if canEditPolicy && graphMode === 'focused' && graphRootDevice}
-								<span class="hud-chip"
-									><strong class="hud-chip-strong"
-										>{graphRootDevice.name || graphRootDevice.ip}</strong
-									> focus</span
-								>
+								<span class="hud-chip">
+									<strong class="hud-chip-strong">
+										{graphRootDevice.name || graphRootDevice.ip}
+									</strong> focus
+								</span>
 							{/if}
 							{#if canEditPolicy}
 								<div class="mode-toggle">
@@ -603,29 +603,37 @@
 								title="Zoom in"
 								aria-label="Zoom in"
 								onclick={() => graphAPI?.zoom(1.2)}
-								class="graph-control">+</button
+								class="graph-control"
 							>
+								+
+							</button>
 							<button
 								type="button"
 								title="Zoom out"
 								aria-label="Zoom out"
 								onclick={() => graphAPI?.zoom(0.8)}
-								class="graph-control">-</button
+								class="graph-control"
 							>
+								-
+							</button>
 							<button
 								type="button"
 								title="Fit to view"
 								aria-label="Fit to view"
 								onclick={() => graphAPI?.fit()}
-								class="graph-control">⌖</button
+								class="graph-control"
 							>
+								⌖
+							</button>
 							<button
 								type="button"
 								title="Reflow layout"
 								aria-label="Reflow layout"
 								onclick={() => graphAPI?.reflow()}
-								class="graph-control">↻</button
+								class="graph-control"
 							>
+								↻
+							</button>
 						</div>
 					{/if}
 
@@ -673,9 +681,9 @@
 							<ul class="m-0 list-none space-y-[0.55rem] p-0">
 								{#each tailscaleSetup.hints ?? [] as hint (hint.id)}
 									<li class="setup-hint">
-										<span class="setup-hint-label"
-											>{hint.id === 'auth-key' ? 'Recommended' : 'Alternative'}</span
-										>
+										<span class="setup-hint-label">
+											{hint.id === 'auth-key' ? 'Recommended' : 'Alternative'}
+										</span>
 										<p class="mb-0 text-[0.88rem] leading-snug text-primary">{hint.message}</p>
 									</li>
 								{/each}

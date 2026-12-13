@@ -110,27 +110,28 @@
 		<div class="border-base-light mb-[0.85rem] border-b pb-[0.85rem]">
 			<h3 class="section-title">Policy</h3>
 			<div class="detail-row">
-				<span class="detail-label">Scope</span><span class="detail-value"
-					>{selectedEdge.accessScope || 'limited'}</span
-				>
+				<span class="detail-label">Scope</span><span class="detail-value">
+					{selectedEdge.accessScope || 'limited'}
+				</span>
 			</div>
 			<div class="detail-row">
-				<span class="detail-label">Ports</span><span class="detail-value"
-					>{edgePorts(selectedEdge)}</span
-				>
+				<span class="detail-label">Ports</span><span class="detail-value">
+					{edgePorts(selectedEdge)}
+				</span>
 			</div>
 			<div class="detail-row">
-				<span class="detail-label">Protocols</span><span class="detail-value"
-					>{selectedEdge.protocols?.length ? selectedEdge.protocols.join(', ') : 'tcp'}</span
-				>
+				<span class="detail-label">Protocols</span><span class="detail-value">
+					{selectedEdge.protocols?.length ? selectedEdge.protocols.join(', ') : 'tcp'}
+				</span>
 			</div>
 			<div class="detail-row">
 				<span class="detail-label">Rules</span>
 				<span class="detail-value">
 					{#if selectedEdge.policyRefs?.length}
 						{#each selectedEdge.policyRefs as ref, index (ref.section + ref.index)}
-							<span class="ref-chip">{ref.section} #{ref.index + 1}</span
-							>{#if index < selectedEdge.policyRefs.length - 1},
+							<span class="ref-chip">
+								{ref.section} #{ref.index + 1}
+							</span>{#if index < selectedEdge.policyRefs.length - 1},
 							{/if}
 						{/each}
 					{:else}
@@ -183,17 +184,17 @@
 			<div class="border-base-light mb-[0.85rem] border-b pb-[0.85rem]">
 				<h3 class="section-title">Collapsed fleet</h3>
 				<p class="m-0 text-[0.85rem] leading-[1.45] text-secondary">
-					This node represents <strong class="text-primary"
-						>{selectedAggregate.members.length}</strong
-					>
+					This node represents <strong class="text-primary">
+						{selectedAggregate.members.length}
+					</strong>
 					devices tagged
 					<span class="tag-pill">{selectedAggregate.tag}</span>. Any member can serve the same role
 					in your tailnet (for example as an exit node).
 				</p>
 				<div class="detail-row mt-3">
-					<span class="detail-label">Online</span><span class="detail-value"
-						>{aggregateOnlineCount} / {selectedAggregate.members.length}</span
-					>
+					<span class="detail-label">Online</span><span class="detail-value">
+						{aggregateOnlineCount} / {selectedAggregate.members.length}
+					</span>
 				</div>
 			</div>
 		{/if}
@@ -201,14 +202,14 @@
 		<div class="border-base-light mb-[0.85rem] border-b pb-[0.85rem]">
 			<h3 class="section-title">Reachability</h3>
 			<div class="detail-row">
-				<span class="detail-label">Can reach</span><span class="detail-value"
-					>{outgoingEdges.length} visible target{outgoingEdges.length === 1 ? '' : 's'}</span
-				>
+				<span class="detail-label">Can reach</span><span class="detail-value">
+					{outgoingEdges.length} visible target{outgoingEdges.length === 1 ? '' : 's'}
+				</span>
 			</div>
 			<div class="detail-row">
-				<span class="detail-label">Reachable by</span><span class="detail-value"
-					>{incomingEdges.length} visible source{incomingEdges.length === 1 ? '' : 's'}</span
-				>
+				<span class="detail-label">Reachable by</span><span class="detail-value">
+					{incomingEdges.length} visible source{incomingEdges.length === 1 ? '' : 's'}
+				</span>
 			</div>
 		</div>
 
@@ -220,14 +221,14 @@
 				</div>
 			{:else}
 				<div class="detail-row">
-					<span class="detail-label">Owner</span><span class="detail-value"
-						>{selectedDevice.owner || 'unknown'}</span
-					>
+					<span class="detail-label">Owner</span><span class="detail-value">
+						{selectedDevice.owner || 'unknown'}
+					</span>
 				</div>
 				<div class="detail-row">
-					<span class="detail-label">OS</span><span class="detail-value"
-						>{selectedDevice.os || 'unknown'}</span
-					>
+					<span class="detail-label">OS</span><span class="detail-value">
+						{selectedDevice.os || 'unknown'}
+					</span>
 				</div>
 			{/if}
 		</div>
@@ -236,16 +237,16 @@
 			<div class="border-base-light mb-[0.85rem] border-b pb-[0.85rem]">
 				<h3 class="section-title">Network</h3>
 				<div class="detail-row">
-					<span class="detail-label">IP</span><span class="detail-value"
-						>{selectedDevice.ip || 'unknown'}</span
-					>
+					<span class="detail-label">IP</span><span class="detail-value">
+						{selectedDevice.ip || 'unknown'}
+					</span>
 				</div>
 				<div class="detail-row">
-					<span class="detail-label">Tailscale IPs</span><span class="detail-value"
-						>{selectedDevice.tailscaleIps.length
+					<span class="detail-label">Tailscale IPs</span><span class="detail-value">
+						{selectedDevice.tailscaleIps.length
 							? selectedDevice.tailscaleIps.join(', ')
-							: 'unknown'}</span
-					>
+							: 'unknown'}
+					</span>
 				</div>
 			</div>
 		{/if}
@@ -268,9 +269,9 @@
 					{#each selectedAggregate.members as member (member.id)}
 						<li class="member-item">
 							<span class="dot" class:online={member.online}></span>
-							<span class="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap"
-								>{member.name}</span
-							>
+							<span class="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap">
+								{member.name}
+							</span>
 						</li>
 					{/each}
 				</ul>

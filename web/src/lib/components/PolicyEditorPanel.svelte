@@ -51,8 +51,10 @@
 				class="close-button"
 				title="Close policy editor"
 				aria-label="Close policy editor"
-				onclick={onClose}>×</button
+				onclick={onClose}
 			>
+				×
+			</button>
 		</header>
 
 		<div class="editor-body">

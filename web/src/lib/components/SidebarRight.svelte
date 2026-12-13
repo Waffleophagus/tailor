@@ -103,8 +103,10 @@
 				<span
 					class="mini-avatar grid h-7 w-7 shrink-0 place-items-center rounded-full text-[0.65rem] font-bold text-white"
 					style:background-color={avatarColor}
-					data-subnet-router={selectedDevice.subnetRouter}>{deviceInitials}</span
+					data-subnet-router={selectedDevice.subnetRouter}
 				>
+					{deviceInitials}
+				</span>
 			</button>
 		{:else}
 			<span class="text-[0.75rem] font-bold text-muted" title="Nothing selected">—</span>

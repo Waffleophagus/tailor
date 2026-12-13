@@ -69,8 +69,9 @@
 					aria-label="Close"
 					onclick={handleClose}
 					class="grid h-8 w-8 cursor-pointer place-items-center rounded-md border border-panel-border bg-panel-weak text-xl leading-none text-primary transition-[background-color,border-color] duration-[160ms] ease-out hover:border-teal hover:bg-hover"
-					>×</button
 				>
+					×
+				</button>
 			</div>
 			<form
 				{@attach fromAction(initAuthForm, () => initialTailnet)}
@@ -111,12 +112,12 @@
 					</p>
 				{/if}
 				<div class="flex justify-end gap-2 pt-[0.2rem]">
-					<button class="btn-secondary" type="button" onclick={handleClose} disabled={cloudBusy}
-						>Cancel</button
-					>
-					<button class="btn-primary" type="submit" disabled={cloudBusy}
-						>{cloudBusy ? 'Connecting...' : 'Fetch Policy'}</button
-					>
+					<button class="btn-secondary" type="button" onclick={handleClose} disabled={cloudBusy}>
+						Cancel
+					</button>
+					<button class="btn-primary" type="submit" disabled={cloudBusy}>
+						{cloudBusy ? 'Connecting...' : 'Fetch Policy'}
+					</button>
 				</div>
 			</form>
 		</div>

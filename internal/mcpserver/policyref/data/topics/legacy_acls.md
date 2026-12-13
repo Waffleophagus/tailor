@@ -26,6 +26,9 @@ Rules:
 - Legacy field names `users` (for `src`) and `ports` (for `dst`) still work. Write `src` and `dst`.
 - ACLs cannot express `app` capabilities or `via`. You cannot restrict use of specific exit nodes with ACLs.
 - ACLs are additive and can coexist with grants.
+- ACLs keep working indefinitely but get no new features. Write new rules as grants.
+- ACLs are deny-by-default, directional, and enforced on the destination device. They do not affect a device's local network traffic.
+- A policy file with no access rules at all gets Tailscale's default allow-all policy. To deny everything, set `"acls": []`.
 - For 4via6 subnet routers, use the IPv6 address or CIDR as the destination.
 
 Migration:
