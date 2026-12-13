@@ -28,7 +28,7 @@ Rules:
 - ACLs are additive and can coexist with grants.
 - ACLs keep working indefinitely but get no new features. Write new rules as grants.
 - ACLs are deny-by-default, directional, and enforced on the destination device. They do not affect a device's local network traffic.
-- A policy file with no access rules at all gets Tailscale's default allow-all policy. To deny everything, set `"acls": []`.
+- A policy file with no `acls` and no `grants` gets Tailscale's default allow-all policy. `"acls": []` denies all ACL traffic, but grants still apply: to deny everything, also remove or empty `grants`.
 - For 4via6 subnet routers, use the IPv6 address or CIDR as the destination.
 
 Migration:
